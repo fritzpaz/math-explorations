@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "math-explorations"
+version = "1.0.0"
+description = "Executable mathematical explorations: Monkey Bars Triangle (OEIS P419), Hardest Straight-In Pool Shot, Finite Point-Set Topology (355 topologies / 33 spaces), and Rumors with Personality ODE."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{ name = "Fritz Stapfer Paz" }]
+dependencies = []
+
+[project.scripts]
+math-explorations = "math_explorations.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
